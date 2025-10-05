@@ -4,7 +4,7 @@ A minimal new tab page showing newly available web platform baseline features.
 
 ## Live Demo
 
-https://kartikanandmsft.github.io/baseline-ntp
+https://kartikanandmsft.github.io/baseline-ntp/newtab.html
 
 ## Install as Browser Extension
 
