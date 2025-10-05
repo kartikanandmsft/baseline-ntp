@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Baseline Dashboard",
+  "version": "1.0",
+  "description": "Track web platform feature availability across browsers using Baseline",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://api.webstatus.dev/*"]
+}

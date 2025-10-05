@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Baseline Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <h1>BASELINE</h1>
+        <p class="subtitle">
+          Newly available web platform features in the last year
+        </p>
+      </header>
+
+      <div class="search-section">
+        <input
+          type="text"
+          id="featureSearch"
+          placeholder="Search for a web feature..."
+        />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="status-cards">
+        <div class="card">
+          <img
+            class="card-logo"
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain-wordmark.svg"
+            alt="HTML Logo"
+          />
+          <h3>HTML/DOM</h3>
+          <p class="count" id="htmlCount">Loading...</p>
+        </div>
+
+        <div class="card">
+          <img
+            class="card-logo"
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain-wordmark.svg"
+            alt="CSS Logo"
+          />
+          <h3>CSS</h3>
+          <p class="count" id="cssCount">Loading...</p>
+        </div>
+
+        <div class="card">
+          <img
+            class="card-logo"
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg"
+            alt="JavaScript Logo"
+          />
+          <h3>JavaScript</h3>
+          <p class="count" id="jsCount">Loading...</p>
+        </div>
+      </div>
+
+      <section class="featured-section" id="cssFeatures"></section>
+
+      <section class="featured-section" id="htmlFeatures"></section>
+
+      <section class="featured-section" id="jsFeatures"></section>
+    </div>
+
+    <script src="baseline.js"></script>
+  </body>
+</html>
